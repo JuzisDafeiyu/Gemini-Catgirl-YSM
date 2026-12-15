@@ -1,0 +1,115 @@
+{
+  "spec": 2,
+  "metadata": {
+    "name": "Gemini猫娘（星空高定版）",
+    "tips": "蓝紫渐变粉尖 Gemini 猫娘高定华丽版 v5（512×512 高清贴图｜基于官方 CC BY-NC-SA 4.0 魔法酒狐骨架深度重塑：挂脖露肩银河星空短裙装、立体发光星链与四芒星群、背后超大紫粉渐变立体蝴蝶结、4片星纱燕尾、星空水晶法杖与小翅膀短靴）",
+    "license": {
+      "type": "CC BY-NC-SA 4.0"
+    },
+    "authors": [
+      {
+        "name": "酥雪Suxue（二创定制）",
+        "role": "512×512 高清星空华丽礼服重塑 / 发光星链与大蝴蝶结 / 异色瞳与星空水晶法杖定制",
+        "avatar": "avatar/suxue.jpg",
+        "comment": "基于官方魔法酒狐 CC BY-NC-SA 4.0 骨架升级至 512×512 高定华丽 Gemini 猫娘星空礼服！"
+      },
+      {
+        "name": "星海境",
+        "role": "模型/动画修改",
+        "avatar": "avatar/xinghai.avif",
+        "contact": {
+          "Bilibili": "https://space.bilibili.com/66634439"
+        },
+        "comment": "繁星凝望着海洋，海洋拥抱着风帆。"
+      },
+      {
+        "name": "伊蕾娜教代行教皇",
+        "role": "帽子模型",
+        "avatar": "avatar/yll.jpg",
+        "contact": {
+          "Bilibili": "https://space.bilibili.com/519088494"
+        },
+        "comment": "OwO"
+      }
+    ],
+    "link": {
+      "home": "https://modrinth.com/mod/yes-steve-model",
+      "donate": "https://afdian.com/a/ysmmod"
+    }
+  },
+  "properties": {
+    "extra_animation": {
+      "extra0": "#staff",
+      "extra1": "#charge_circle",
+      "extra2": "",
+      "extra3": "",
+      "extra4": "",
+      "extra5": "",
+      "extra6": "",
+      "extra7": ""
+    },
+    "preview_animation": "gui",
+    "free": true,
+    "height_scale": 0.7,
+    "width_scale": 0.7,
+    "render_layers_first": false,
+    "disable_preview_rotation": false,
+    "all_cutout": false,
+    "extra_animation_buttons": [
+      {
+        "id": "staff",
+        "name": "隐藏/显示法杖",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "隐藏/显示法杖",
+            "description": "隐藏&显示",
+            "value": "v.roaming.B"
+          }
+        ]
+      },
+      {
+        "id": "charge_circle",
+        "name": "蓄力法阵特效开关",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "关闭蓄力法阵特效",
+            "description": "关闭&开启",
+            "value": "v.roaming.C"
+          }
+        ]
+      }
+    ],
+    "gui_no_lighting": false,
+    "default_texture": "suxue_starry"
+  },
+  "files": {
+    "player": {
+      "model": {
+        "main": "models/main.json",
+        "arm": "models/arm.json"
+      },
+      "animation": {
+        "arm": "animations/arm.animation.json",
+        "main": "animations/main.animation.json",
+        "extra": "animations/extra.animation.json",
+        "tac": "animations/tac.animation.json",
+        "carryon": "animations/carryon.animation.json",
+        "tlm": "animations/tlm.animation.json",
+        "irons_spell_books": "animations/iss.animation.json"
+      },
+      "animation_controllers": [
+        "controller/wine_fox.animation_controllers.json"
+      ],
+      "texture": [
+        {
+          "uv": "textures/suxue_starry.png"
+        },
+        {
+          "uv": "textures/suxue_ice.png"
+        }
+      ]
+    }
+  }
+}
