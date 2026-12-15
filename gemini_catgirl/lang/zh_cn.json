@@ -1,6 +1,6 @@
 {
   "metadata.name": "Gemini猫娘",
-  "metadata.tips": "蓝紫渐变粉尖 Gemini 猫娘 YSM 模型 v5（512px 高定华丽星空短裙 + 立体大蝴蝶结 + 发光星链 + 水晶法杖）",
-  "texture.suxue_starry": "银河星空高定（经典）",
-  "texture.suxue_ice": "极光冰雪高定（清凉）"
+  "metadata.tips": "蓝紫渐变粉尖 Gemini 猫娘 YSM 模型 v7（1024px 萌系Q版比例 + 蓬松波浪大长发 + 超大粉金异色瞳 + 星穹高定礼服）",
+  "texture.suxue_starry": "星穹公主高定（默认）",
+  "texture.suxue_ice": "极光圣雪高定（清凉）"
 }

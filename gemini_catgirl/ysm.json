@@ -1,17 +1,17 @@
 {
   "spec": 2,
   "metadata": {
-    "name": "Gemini猫娘（星空高定版）",
-    "tips": "蓝紫渐变粉尖 Gemini 猫娘高定华丽版 v5（512×512 高清贴图｜基于官方 CC BY-NC-SA 4.0 魔法酒狐骨架深度重塑：挂脖露肩银河星空短裙装、立体发光星链与四芒星群、背后超大紫粉渐变立体蝴蝶结、4片星纱燕尾、星空水晶法杖与小翅膀短靴）",
+    "name": "Gemini猫娘（v7 1024px 萌系星穹高定版）",
+    "tips": "蓝紫渐变粉尖 Gemini 猫娘 v7 萌系星穹高定版（1024×1024 超清贴图｜基于官方 CC BY-NC-SA 4.0 魔法酒狐骨架深度重塑：娇小 Q 版约2.9头身比例（height_scale 0.62 / width_scale 0.65）、14束蓬松波浪大长发与俏皮外翘卷尖、心形刘海与贴脸樱花粉鬓发、超大粉金异色宝石眼与蜜桃腮红、8片交错星绒花瓣上裙摆、银河星云主裙摆、20片更蓬松宽展的A字荷叶蕾丝裙撑、背后皇室双层星缎大蝴蝶结与6片星河燕尾、束腰绑带礼服上衣、广袖星纱袖套、蕾丝过膝袜与鎏金星翼短靴、干净四芒星发饰与实心金色新月发夹，轮盘额外附带萌系眨眼彩蛋！）",
     "license": {
       "type": "CC BY-NC-SA 4.0"
     },
     "authors": [
       {
         "name": "酥雪Suxue（二创定制）",
-        "role": "512×512 高清星空华丽礼服重塑 / 发光星链与大蝴蝶结 / 异色瞳与星空水晶法杖定制",
+        "role": "v7 1024×1024 萌系Q版比例 / 蓬松波浪大长发 / 超大宝石异色瞳 / 星穹高定礼服与星月头饰重塑",
         "avatar": "avatar/suxue.jpg",
-        "comment": "基于官方魔法酒狐 CC BY-NC-SA 4.0 骨架升级至 512×512 高定华丽 Gemini 猫娘星空礼服！"
+        "comment": "基于官方魔法酒狐 CC BY-NC-SA 4.0 骨架升级至 1024×1024 萌系星穹高定 Gemini 猫娘 v7（全署名与许可完整保留）！"
       },
       {
         "name": "星海境",
@@ -46,12 +46,13 @@
       "extra4": "",
       "extra5": "",
       "extra6": "",
-      "extra7": ""
+      "extra7": "",
+      "suxue_wink": "萌系眨眼表情彩蛋"
     },
     "preview_animation": "gui",
     "free": true,
-    "height_scale": 0.7,
-    "width_scale": 0.7,
+    "height_scale": 0.62,
+    "width_scale": 0.65,
     "render_layers_first": false,
     "disable_preview_rotation": false,
     "all_cutout": false,
@@ -77,6 +78,18 @@
             "title": "关闭蓄力法阵特效",
             "description": "关闭&开启",
             "value": "v.roaming.C"
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "name": "萌系腮红表情彩蛋",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "开启萌系蜜桃心形腮红",
+            "description": "关闭&开启",
+            "value": "v.roaming.D"
           }
         ]
       }
