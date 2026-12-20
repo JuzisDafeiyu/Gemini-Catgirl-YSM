@@ -1,0 +1,128 @@
+{
+  "spec": 2,
+  "metadata": {
+    "name": "Gemini猫娘（v7-pixel 256px 原味像素细长猫尾版）",
+    "tips": "蓝紫渐变粉尖 Gemini 猫娘 v7-pixel 原味像素细长猫尾版（256×256 MC 原味锐利像素风 + 16×16 手绘粉金异色宝石像素眼 + 7 节优雅细长 S 形猫咪长尾｜内置星穹公主 & 极光圣雪双涂装，可与 v7.1 1024px 高定蓬松尾版同时安装共存！）",
+    "license": {
+      "type": "CC BY-NC-SA 4.0"
+    },
+    "authors": [
+      {
+        "name": "酥雪Suxue（二创定制）",
+        "role": "v7-pixel 256×256 原味像素重绘 / 7 节细长 S 形猫尾重塑 / 16×16 像素异色瞳与双涂装",
+        "avatar": "avatar/suxue.jpg",
+        "comment": "基于官方魔法酒狐 CC BY-NC-SA 4.0 骨架重塑的原味像素细长猫尾版（全署名与许可完整保留）！"
+      },
+      {
+        "name": "星海境",
+        "role": "模型/动画修改",
+        "avatar": "avatar/xinghai.avif",
+        "contact": {
+          "Bilibili": "https://space.bilibili.com/66634439"
+        },
+        "comment": "繁星凝望着海洋，海洋拥抱着风帆。"
+      },
+      {
+        "name": "伊蕾娜教代行教皇",
+        "role": "帽子模型",
+        "avatar": "avatar/yll.jpg",
+        "contact": {
+          "Bilibili": "https://space.bilibili.com/519088494"
+        },
+        "comment": "OwO"
+      }
+    ],
+    "link": {
+      "home": "https://modrinth.com/mod/yes-steve-model",
+      "donate": "https://afdian.com/a/ysmmod"
+    }
+  },
+  "properties": {
+    "extra_animation": {
+      "extra0": "#staff",
+      "extra1": "#charge_circle",
+      "extra2": "",
+      "extra3": "",
+      "extra4": "",
+      "extra5": "",
+      "extra6": "",
+      "extra7": "",
+      "suxue_wink": "萌系眨眼表情彩蛋"
+    },
+    "preview_animation": "gui",
+    "free": true,
+    "height_scale": 0.62,
+    "width_scale": 0.65,
+    "render_layers_first": false,
+    "disable_preview_rotation": false,
+    "all_cutout": false,
+    "extra_animation_buttons": [
+      {
+        "id": "staff",
+        "name": "隐藏/显示法杖",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "隐藏/显示法杖",
+            "description": "隐藏&显示",
+            "value": "v.roaming.B"
+          }
+        ]
+      },
+      {
+        "id": "charge_circle",
+        "name": "蓄力法阵特效开关",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "关闭蓄力法阵特效",
+            "description": "关闭&开启",
+            "value": "v.roaming.C"
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "name": "萌系腮红表情彩蛋",
+        "config_forms": [
+          {
+            "type": "checkbox",
+            "title": "开启萌系蜜桃心形腮红",
+            "description": "关闭&开启",
+            "value": "v.roaming.D"
+          }
+        ]
+      }
+    ],
+    "gui_no_lighting": false,
+    "default_texture": "suxue_starry"
+  },
+  "files": {
+    "player": {
+      "model": {
+        "main": "models/main.json",
+        "arm": "models/arm.json"
+      },
+      "animation": {
+        "arm": "animations/arm.animation.json",
+        "main": "animations/main.animation.json",
+        "extra": "animations/extra.animation.json",
+        "tac": "animations/tac.animation.json",
+        "carryon": "animations/carryon.animation.json",
+        "tlm": "animations/tlm.animation.json",
+        "irons_spell_books": "animations/iss.animation.json"
+      },
+      "animation_controllers": [
+        "controller/wine_fox.animation_controllers.json"
+      ],
+      "texture": [
+        {
+          "uv": "textures/suxue_starry.png"
+        },
+        {
+          "uv": "textures/suxue_ice.png"
+        }
+      ]
+    }
+  }
+}
